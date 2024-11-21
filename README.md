@@ -5,7 +5,7 @@
 - 👯 I'm looking for jobs related to front end programming
 - 🤔 I'm looking for partnerships or groups to develop something together
 - 💬 Ask me about anything.
-- 📫 How to contact me: luiz.limah22@gmail.com
+- 📫 How to contact me: limachluiz@icloud.com
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=luizhlima&theme=tokyonight)](https://github.com/luizhlima/github-readme-stats)
 
