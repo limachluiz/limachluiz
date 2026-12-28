@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Luiz+Lima+%F0%9F%91%8B;Desenvolvedor+Front-End;TypeScript+%7C+Angular+%7C+Node.js;Em+busca+de+vaga+Jr+remota)](https://github.com/limachluiz)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Luiz+Lima+%F0%9F%91%8B;Desenvolvedor+Web+Full+Stack;TypeScript+%7C+Angular+%7C+Node.js;Em+busca+de+vaga+Jr+remota)](https://github.com/limachluiz)
 
 ### Construindo interfaces que funcionam de verdade — e aprendendo engenharia por trás delas.
 
@@ -11,7 +11,7 @@
 ![Disponível](https://img.shields.io/badge/Dispon%C3%ADvel-Vagas%20J%C3%BAnior%20Remotas-00D4FF?style=flat-square)
 ![Localização](https://img.shields.io/badge/Manaus-AM-0f172a?style=flat-square&logo=googlemaps&logoColor=00D4FF)
 
-[🌐 luizlima.dev.br](https://luizlima.dev.br) &nbsp;•&nbsp; [𝕏 @limachluiz](https://x.com/limachluiz) &nbsp;•&nbsp; [✉️ luiz.limah22@gmail.com](mailto:luiz.limah22@gmail.com)
+[🌐 luizlima.dev.br](https://luizlima.dev.br) &nbsp;•&nbsp; [𝕏 @limachluiz](https://x.com/limachluiz) &nbsp;•&nbsp; [✉️ limachluiz@gmail.com](mailto:limachluiz@gmail.com)
 
 </div>
 
@@ -19,13 +19,14 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou o **Luiz Lima**, desenvolvedor front-end de **Manaus / AM**, cursando **Engenharia de Software na Gran** e focado em virar um engenheiro completo — do front ao back, do código à revisão.
+Sou o **Luiz Lima**, desenvolvedor web full stack de **Manaus / AM**, com capacitação pelo **INDT**, cursando **Engenharia de Software na Gran** e focado em virar um engenheiro completo — do front ao back, do código à revisão.
 
 Hoje eu trabalho como **revisor e responsável por código no projeto crivora**, revisando PRs do Dependabot em serviços **Python** e em uma aplicação web **Node.js**. É ali que eu aprendo, na prática, o que separa um código que funciona de um código que dá para manter.
 
 > 🎯 **Objetivo agora:** uma vaga **Front-End Júnior** ou **Engenharia de Software Júnior**, **remota**, onde eu possa crescer com code review, testes e projetos reais.
 
 - 🎓 **Engenharia de Software — Gran** · 1º e 2º períodos
+- 🎓 **Capacitação em Desenvolvimento Web Full Stack — INDT**
 - 👀 **Foco atual:** TypeScript, Angular, Node.js e boas práticas de revisão de código
 - 💡 **O que eu gosto:** interfaces limpas, APIs bem pensadas e resolver problema de usuário real
 - 🌱 **Aprendendo:** Python, PostgreSQL e DevOps básico
@@ -84,7 +85,7 @@ Estou aberto a **vagas júnior, freelas, projetos open source e parcerias para a
 
 - 🌐 **Site:** [luizlima.dev.br](https://luizlima.dev.br)
 - 𝕏 **X / Twitter:** [@limachluiz](https://x.com/limachluiz)
-- ✉️ **E-mail:** [luiz.limah22@gmail.com](mailto:luiz.limah22@gmail.com)
+- ✉️ **E-mail:** [limachluiz@gmail.com](mailto:limachluiz@gmail.com)
 - 📍 **Manaus / AM — Brasil** · trabalho remoto
 
 <div align="center">
