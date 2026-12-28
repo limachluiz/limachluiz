@@ -21,12 +21,12 @@
 
 Sou o **Luiz Lima**, desenvolvedor web full stack de **Manaus / AM**, com capacitação pelo **INDT**, cursando **Engenharia de Software na Gran** e focado em virar um engenheiro completo — do front ao back, do código à revisão.
 
-Hoje sou **2º Tenente do Exército Brasileiro** e trabalho no **4º Centro de Telemática de Área (4º CTA)**, na **Seção de Projetos de TI** da Divisão Técnica. Prestamos apoio a todas as Organizações Militares vinculadas ao **Comando Militar da Amazônia (CMA)**: mais de 54, no Amazonas, em Roraima, em Rondônia e no Acre.
+Entrei no **Exército Brasileiro** em 2022, chefiando a seção de TI do **7º Batalhão de Polícia do Exército (7º BPE)**. Desde 2025, como **2º Tenente**, trabalho no **4º Centro de Telemática de Área (4º CTA)**, na **Seção de Projetos de TI** da Divisão Técnica. Prestamos apoio a todas as Organizações Militares vinculadas ao **Comando Militar da Amazônia (CMA)**: mais de 54, no Amazonas, em Roraima, em Rondônia e no Acre.
 
 Sou projetista de **infraestrutura de redes, cabeamento estruturado, fibra óptica** e, agora, **CFTV**. Nesse trabalho, desenvolvi dois sistemas para a seção:
 
-- **SAGEP, Sistema de Apoio à Gestão de Projetos:** acompanha todas as fases do projeto, da estimativa de preço ao pagamento da NF-e do fornecedor. Feito com Node.js, TypeScript, Prisma e Tailwind CSS.
-- **SISPROJ:** sistema web para desenhar projetos de CFTV e de infraestrutura sobre uma captura do Google Maps, com quantitativo, estimativa e exportação em PDF e DXF.
+- **SAGEP, Sistema de Apoio à Gestão de Projetos:** acompanha todas as fases do projeto, da estimativa de preço ao pagamento da NF-e do fornecedor. Tem Kanban, Gantt, painéis, controle de saldo da ata e importação de atas do Compras.gov.br. Feito com Node.js, TypeScript, Prisma, PostgreSQL, React e Tailwind CSS.
+- **SISPROJ:** sistema web para desenhar projetos de CFTV e de infraestrutura sobre uma captura do Google Maps, com quantitativo, estimativa de preço, memorial descritivo e exportação para PDF e AutoCAD (DXF). Funciona offline, no navegador ou no Windows.
 
 > 🎯 **Objetivo agora:** uma vaga **Front-End Júnior** ou **Engenharia de Software Júnior**, **remota**, onde eu possa crescer com code review, testes e projetos reais.
 
@@ -34,7 +34,7 @@ Sou projetista de **infraestrutura de redes, cabeamento estruturado, fibra ópti
 - 🎓 **Capacitação em Desenvolvimento Web Full Stack — INDT**
 - 👀 **Foco atual:** TypeScript, Angular, Node.js e boas práticas de revisão de código
 - 💡 **O que eu gosto:** interfaces limpas, APIs bem pensadas e resolver problema de usuário real
-- 🌱 **Aprendendo:** Python, PostgreSQL e DevOps básico
+- 🌱 **Aprendendo:** Python e DevOps
 
 ---
 
@@ -42,15 +42,15 @@ Sou projetista de **infraestrutura de redes, cabeamento estruturado, fibra ópti
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=ts,js,angular,nodejs,html,css,python,postgres,git,github,vscode,linux&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,js,react,angular,nodejs,prisma,tailwind,html,css,python,postgres,docker,git,github,vscode,linux&theme=dark)](https://skillicons.dev)
 
 </div>
 
 | | Tecnologias |
 |---|---|
-| **Front-End** | TypeScript · JavaScript · Angular · Tailwind CSS · HTML5 · CSS3 · Bootstrap |
-| **Back-End** | Node.js · Prisma · Python · APIs REST |
-| **Dados & Infra** | PostgreSQL · Git & GitHub · Shell · DevOps básico |
+| **Front-End** | TypeScript · JavaScript · React · Angular · Tailwind CSS · HTML5 · CSS3 · Bootstrap |
+| **Back-End** | Node.js · Express · Prisma · Python · APIs REST |
+| **Dados & Infra** | PostgreSQL · Docker · Git & GitHub · Shell · DevOps básico |
 | **Redes** | Projeto de redes · Cabeamento estruturado · Fibra óptica · CFTV |
 | **Prática diária** | Code Review · Dependabot · GitHub Actions · Clean Code |
 
