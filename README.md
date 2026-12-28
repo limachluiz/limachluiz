@@ -21,7 +21,12 @@
 
 Sou o **Luiz Lima**, desenvolvedor web full stack de **Manaus / AM**, com capacitação pelo **INDT**, cursando **Engenharia de Software na Gran** e focado em virar um engenheiro completo — do front ao back, do código à revisão.
 
-Hoje eu trabalho como **revisor e responsável por código no projeto crivora**, revisando PRs do Dependabot em serviços **Python** e em uma aplicação web **Node.js**. É ali que eu aprendo, na prática, o que separa um código que funciona de um código que dá para manter.
+Hoje sou **2º Tenente do Exército Brasileiro** e trabalho no **4º Centro de Telemática de Área (4º CTA)**, na **Seção de Projetos de TI** da Divisão Técnica. Prestamos apoio a todas as Organizações Militares vinculadas ao **Comando Militar da Amazônia (CMA)**: mais de 54, no Amazonas, em Roraima, em Rondônia e no Acre.
+
+Sou projetista de **infraestrutura de redes, cabeamento estruturado, fibra óptica** e, agora, **CFTV**. Nesse trabalho, desenvolvi dois sistemas para a seção:
+
+- **SAGEP, Sistema de Apoio à Gestão de Projetos:** acompanha todas as fases do projeto, da estimativa de preço ao pagamento da NF-e do fornecedor. Feito com Node.js, TypeScript, Prisma e Tailwind CSS.
+- **SISPROJ:** sistema web para desenhar projetos de CFTV e de infraestrutura sobre uma captura do Google Maps, com quantitativo, estimativa e exportação em PDF e DXF.
 
 > 🎯 **Objetivo agora:** uma vaga **Front-End Júnior** ou **Engenharia de Software Júnior**, **remota**, onde eu possa crescer com code review, testes e projetos reais.
 
@@ -43,9 +48,10 @@ Hoje eu trabalho como **revisor e responsável por código no projeto crivora**,
 
 | | Tecnologias |
 |---|---|
-| **Front-End** | TypeScript · JavaScript · Angular · HTML5 · CSS3 · Bootstrap |
-| **Back-End** | Node.js · Python · APIs REST |
+| **Front-End** | TypeScript · JavaScript · Angular · Tailwind CSS · HTML5 · CSS3 · Bootstrap |
+| **Back-End** | Node.js · Prisma · Python · APIs REST |
 | **Dados & Infra** | PostgreSQL · Git & GitHub · Shell · DevOps básico |
+| **Redes** | Projeto de redes · Cabeamento estruturado · Fibra óptica · CFTV |
 | **Prática diária** | Code Review · Dependabot · GitHub Actions · Clean Code |
 
 ---
@@ -54,15 +60,16 @@ Hoje eu trabalho como **revisor e responsável por código no projeto crivora**,
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| **[SAGEP — Web](https://github.com/limachluiz/sagep-web)** | Sistema de Apoio à Gestão de Projetos | TypeScript |
-| **[SAGEP — Backend](https://github.com/limachluiz/sagep-backend)** | API e regras de negócio do SAGEP | TypeScript |
-| **[SAGEP — Frontend](https://github.com/limachluiz/sagep-frontend)** | Interface do SAGEP | TypeScript |
+| **[SAGEP — Web](https://github.com/limachluiz/sagep-web)** | Interface do SAGEP: projetos, Kanban, Gantt, painéis e execução financeira | React · TypeScript · Tailwind CSS |
+| **[SAGEP — Backend](https://github.com/limachluiz/sagep-backend)** | API e regras de negócio do SAGEP | Node.js · TypeScript · Prisma · PostgreSQL |
+| **SISPROJ** (código privado) | Editor de projetos de CFTV e fibra óptica sobre imagem de mapa, também em versão desktop | JavaScript · HTML · CSS · Electron |
+| **[SAGEP — Frontend](https://github.com/limachluiz/sagep-frontend)** | Primeira interface do SAGEP | TypeScript |
 | **[Projeto 08 — Rastreamento Backend](https://github.com/limachluiz/projeto08-rastreamento-backend)** | API RESTful para registro e rastreamento de lotes de produção industrial (LotePIM), com controle de insumos e inspeções de qualidade | Node.js · TypeScript · PostgreSQL |
 | **[mundo-geek-api](https://github.com/limachluiz/mundo-geek-api)** | API em TypeScript | TypeScript |
 | **[consultaCep](https://github.com/limachluiz/consultaCep)** | Consulta de CEP em HTML5 + CSS3 + JS | JavaScript |
 | **[devFinance](https://github.com/limachluiz/devFinance)** | Controle simples de gastos financeiros | HTML · CSS · JS |
 
-> O **SAGEP** é meu projeto mais recente e completo: web, backend e frontend em TypeScript, pensado do zero para gestão de projetos.
+> O **SAGEP** é meu projeto mais completo: API e interface em TypeScript, feitas do zero para a rotina real de uma seção de projetos.
 
 ---
 
